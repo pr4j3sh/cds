@@ -1,6 +1,19 @@
 # cds
 
-data structures in C
+implementing data structures in C
+
+## structures
+
+- array
+- string
+- hashmap
+- set
+- linked list
+- stack
+- queue
+- tree
+- graph
+- trie
 
 ## Usage
 
