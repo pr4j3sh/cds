@@ -4,16 +4,17 @@ implementing data structures in C
 
 ## structures
 
-- array
-- string
-- hashmap
-- set
-- linked list
-- stack
-- queue
-- tree
-- graph
-- trie
+- [x] array
+- [x] dynamic arrays
+- [ ] string
+- [ ] hashmap
+- [ ] set
+- [ ] linked list
+- [ ] stack
+- [ ] queue
+- [ ] tree
+- [ ] graph
+- [ ] trie
 
 ## Usage
 
